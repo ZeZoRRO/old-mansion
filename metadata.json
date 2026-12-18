@@ -1,0 +1,6 @@
+{
+  "name": "Pokémon: The Haunted Old Mansion",
+  "description": "A 1-4 player cooperative 3D psychological horror investigation game set in an abandoned Hoenn mansion haunted by Banette.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
